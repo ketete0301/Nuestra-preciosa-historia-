@@ -1,0 +1,25 @@
+WEB DE LAURA — GUÍA RÁPIDA DESDE ANDROID
+
+ARCHIVOS:
+- index.html: textos y secciones de la página.
+- style.css: colores, tamaños, fondos y aspecto.
+- script.js: botón de la carta sorpresa.
+- assets/: aquí van las fotografías.
+
+CAMBIAR TEXTOS:
+Abre index.html en un editor de código y busca el texto que quieras cambiar. Sustituye solo las palabras entre las etiquetas, sin borrar las etiquetas HTML (<p>, <h2>, etc.).
+
+AÑADIR FOTOS:
+1. Abre la carpeta assets.
+2. Sube tus fotos y nómbralas exactamente:
+   foto-colegio.jpg
+   foto-juntos.jpg
+   foto-tenerife.jpg
+3. Si son PNG, cambia en index.html los tres nombres .jpg por .png.
+4. Puedes añadir más bloques <figure> copiando uno de los que ya hay en la sección Nuestros recuerdos.
+
+PUBLICAR / ACTUALIZAR:
+Sube la carpeta completa a un servicio de hosting estático (por ejemplo Netlify Drop). Para actualizar, vuelve a subir la carpeta completa con los cambios. Guarda el enlace público que te entregue el servicio.
+
+IMPORTANTE:
+No compartas contraseñas ni información privada en archivos públicos. Cualquier persona que tenga el enlace podrá ver la página.
